@@ -321,4 +321,15 @@ class StackDictionary
         }
         return $stack->id;
     }
+
+    /**
+     * @throws Exception
+     */
+    public static function getStackIdByStoreIdStackName(int $storeId, string $stackName): int
+    {
+        if (false !== ($id = array_search($stackName, self::getStackNameList($storeId), true))) {
+            return $id;
+        }
+        throw new Exception('Stack not found');
+    }
 }
