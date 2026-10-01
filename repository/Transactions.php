@@ -412,6 +412,9 @@ class Transactions
         if($tranQuantity < 0){
             throw new Exception('Error: quantity must be positive');
         }
+        if (!$rT->stack_to) {
+            throw new Exception('Error: source transaction has no stack (stack_to is null). Transaction id: ' . $rT->id);
+        }
 
         /**
          * move transaction
