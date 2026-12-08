@@ -20,5 +20,8 @@
         "psr-4": {
             "d3yii2\\d3store\\": ""
         }
+    },
+    "extra": {
+        "d3ai-claude": "claude"
     }
 }
